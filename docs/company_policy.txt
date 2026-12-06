@@ -1,0 +1,5 @@
+Project Orion Engineering Handbook:
+1. Deployment Schedule: Production releases occur every Wednesday at 03:00 AM IST. Hotfixes require sign-off from Principal Engineer Vikram Rao.
+2. API Security & Limits: All external REST endpoints enforce a strict rate limit of 150 requests per minute per API key. Authentication uses short-lived JWT tokens expiring every 15 minutes.
+3. Database Guidelines: Primary transactional data is stored in PostgreSQL 16. Schema migrations must be tested in the staging cluster at least 24 hours before production rollout.
+4. Incident Response: For Sev-1 outages, engineers must trigger the automated failover script `orion-failover --region ap-south-1` and notify the on-call channel within 5 minutes.
